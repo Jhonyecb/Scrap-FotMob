@@ -1,0 +1,116 @@
+﻿time,ano,estatistica,valor,posicao
+Bahia,2026,Avaliação do FotMob,"6,93",6
+Bahia,2026,Gols por partida,"1,4",7
+Bahia,2026,Gols sofridos por partida,"1,3",8
+Bahia,2026,Posse média,"53,7%",6
+Bahia,2026,Jogos sem sofrer gols,10,6
+Bahia,2026,Gols esperados (xG),"57,5",6
+Bahia,2026,Diferença de xG,"0,3",13
+Bahia,2026,Chutes a gol por partida,"4,4",11
+Bahia,2026,Grandes chances,89,5
+Bahia,2026,Grande chance perdida,57,7
+Bahia,2026,Passes acertados por partida,"383,7",7
+Bahia,2026,Passes longos acertados por partida,"18,7",20
+Bahia,2026,Cruzamentos acertados por partida,"5,1",3
+Bahia,2026,Pênaltis a favor,11,1
+Bahia,2026,Toques na área adversária,864,8
+Bahia,2026,Escanteios,215,7
+Bahia,2026,Gols de bola parada,13,4
+Bahia,2026,xG concedido,"57,3",16
+Bahia,2026,Interceptações por partida,"9,3",4
+Bahia,2026,Desarmes por partida,"15,8",6
+Bahia,2026,Cortes por partida,"26,7",3
+Bahia,2026,Posse recuperada no terço final por partida,"2,8",15
+Bahia,2026,Gols sofridos de bola parada,9,7
+Bahia,2026,Pênaltis contra,7,4
+Bahia,2026,Defesas por partida,"4,3",2
+Bahia,2026,Faltas por partida,"13,8",6
+Bahia,2026,Cartões amarelos,82,14
+Bahia,2026,Cartões vermelhos,4,15
+Bahia,2025,Avaliação do FotMob,"6,86",6
+Bahia,2025,Gols por partida,"1,3",7
+Bahia,2025,Gols sofridos por partida,"1,2",9
+Bahia,2025,Posse média,"55,2%",3
+Bahia,2025,Jogos sem sofrer gols,13,6
+Bahia,2025,Público,38.167,4
+Bahia,2025,Gols esperados (xG),"55,6",4
+Bahia,2025,Diferença de xG,"6,7",8
+Bahia,2025,Chutes a gol por partida,"4,7",6
+Bahia,2025,Grandes chances,98,2
+Bahia,2025,Grande chance perdida,70,1
+Bahia,2025,Passes acertados por partida,"405,4",3
+Bahia,2025,Passes longos acertados por partida,"20,9",15
+Bahia,2025,Cruzamentos acertados por partida,"4,2",15
+Bahia,2025,Pênaltis a favor,6,8
+Bahia,2025,Toques na área adversária,957,2
+Bahia,2025,Escanteios,180,12
+Bahia,2025,Gols de bola parada,8,15
+Bahia,2025,xG concedido,"48,8",12
+Bahia,2025,Interceptações por partida,"7,3",16
+Bahia,2025,Desarmes por partida,"15,7",11
+Bahia,2025,Cortes por partida,"23,1",14
+Bahia,2025,Posse recuperada no terço final por partida,"3,7",7
+Bahia,2025,Gols sofridos de bola parada,11,10
+Bahia,2025,Pênaltis contra,5,10
+Bahia,2025,Defesas por partida,"2,9",13
+Bahia,2025,Faltas por partida,"12,3",19
+Bahia,2025,Cartões amarelos,81,16
+Bahia,2025,Cartões vermelhos,6,6
+Bahia,2024,Avaliação do FotMob,"6,86",8
+Bahia,2024,Gols por partida,"1,3",8
+Bahia,2024,Gols sofridos por partida,"1,3",12
+Bahia,2024,Posse média,"56,1%",3
+Bahia,2024,Jogos sem sofrer gols,10,8
+Bahia,2024,Público,36.022,4
+Bahia,2024,Gols esperados (xG),"51,7",5
+Bahia,2024,Diferença de xG,"7,7",5
+Bahia,2024,Chutes a gol por partida,"4,6",8
+Bahia,2024,Grandes chances,87,5
+Bahia,2024,Grande chance perdida,58,5
+Bahia,2024,Passes acertados por partida,"450,6",1
+Bahia,2024,Passes longos acertados por partida,"24,0",15
+Bahia,2024,Cruzamentos acertados por partida,"4,8",8
+Bahia,2024,Pênaltis a favor,2,17
+Bahia,2024,Toques na área adversária,798,8
+Bahia,2024,Escanteios,184,11
+Bahia,2024,Gols de bola parada,8,13
+Bahia,2024,xG concedido,"44,0",7
+Bahia,2024,Interceptações por partida,"8,9",9
+Bahia,2024,Desarmes por partida,"15,4",19
+Bahia,2024,Cortes por partida,"17,4",17
+Bahia,2024,Posse recuperada no terço final por partida,"2,6",20
+Bahia,2024,Gols sofridos de bola parada,12,15
+Bahia,2024,Pênaltis contra,3,15
+Bahia,2024,Defesas por partida,"3,1",14
+Bahia,2024,Faltas por partida,"11,5",18
+Bahia,2024,Cartões amarelos,85,19
+Bahia,2024,Cartões vermelhos,1,20
+Bahia,2023,Avaliação do FotMob,"6,88",10
+Bahia,2023,Gols por partida,"1,3",8
+Bahia,2023,Gols sofridos por partida,"1,4",15
+Bahia,2023,Posse média,"49,8%",9
+Bahia,2023,Jogos sem sofrer gols,9,15
+Bahia,2023,Público,36.511,4
+Bahia,2023,Gols esperados (xG),"51,9",4
+Bahia,2023,Diferença de xG,"-0,2",12
+Bahia,2023,Chutes a gol por partida,"4,5",11
+Bahia,2023,Grandes chances,70,9
+Bahia,2023,Grande chance perdida,42,9
+Bahia,2023,Passes acertados por partida,"339,8",10
+Bahia,2023,Passes longos acertados por partida,"24,2",12
+Bahia,2023,Cruzamentos acertados por partida,"4,4",10
+Bahia,2023,Pênaltis a favor,4,14
+Bahia,2023,Toques na área adversária,797,8
+Bahia,2023,Escanteios,209,7
+Bahia,2023,Gols de bola parada,10,6
+Bahia,2023,xG concedido,"52,1",16
+Bahia,2023,Interceptações por partida,"10,5",2
+Bahia,2023,Desarmes por partida,"18,2",2
+Bahia,2023,Cortes por partida,"16,8",15
+Bahia,2023,Posse recuperada no terço final por partida,"3,8",9
+Bahia,2023,Gols sofridos de bola parada,9,12
+Bahia,2023,Pênaltis contra,6,10
+Bahia,2023,Defesas por partida,"3,7",3
+Bahia,2023,Faltas por partida,"14,4",11
+Bahia,2023,Cartões amarelos,93,13
+Bahia,2023,Cartões vermelhos,6,9
