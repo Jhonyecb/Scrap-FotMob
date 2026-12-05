@@ -14,11 +14,11 @@ from selenium.common.exceptions import TimeoutException
 import unicodedata
 
 # ==================== CONFIGURAÇÃO ====================
-ID_JOGADOR = 750067
-NOME_JOGADOR = "pedro"
-NOME_ARQUIVO = "csv/pedro.csv"
-COMPETICAO = "Brasileirão Serie A 2026"
-COMPETICAO_SITE = "Serie A"
+ID_JOGADOR = 1118194
+NOME_JOGADOR = "rodrigo-nestor"
+NOME_ARQUIVO = "csv/rodrigo-nestor.csv"
+COMPETICAO = "Brasileirão Série A"
+COMPETICAO_SITE = "Série A"
 TEMPORADA = "2026"
 
 URL = f"https://www.fotmob.com/players/{ID_JOGADOR}/{NOME_JOGADOR}"
@@ -32,6 +32,12 @@ const textos = sub ? [...sub.querySelectorAll('span')].map(s => s.innerText.trim
 const numeros = textos.filter(t => /^\\d{1,3}(,\\d{3})*$/.test(t));
 const minutos = numeros.length ? numeros[numeros.length - 1] : null;
 return { nome, minutos };
+"""
+
+EXTRAIR_NOME_JS = """
+return document.querySelector('h1')?.innerText?.trim()
+    || document.querySelector("meta[property='og:title']")?.content?.split('|')[0]?.trim()
+    || document.title.split('|')[0].trim();
 """
 
 def criar_driver():
@@ -140,10 +146,14 @@ def scrape(url):
         WebDriverWait(driver, 30).until(
             EC.presence_of_element_located((By.CSS_SELECTOR, "[class*='StatItemCSS']"))
         )
+        nome = driver.execute_script(EXTRAIR_NOME_JS)
+        print("Nome lido:", repr(nome))
+
         if not selecionar_temporada(driver, TEMPORADA, COMPETICAO_SITE):
             raise RuntimeError("Temporada não selecionada. Veja a saída acima.")
         ativar_per_90(driver)
         dados = driver.execute_script(EXTRAIR_JS)
+        dados["nome"] = nome or dados.get("nome") or NOME_JOGADOR
         dados["stats"] = extrair_stats(driver)
     finally:
         driver.quit()
@@ -155,8 +165,8 @@ def salvar_csv(dados, caminho=NOME_ARQUIVO):
         w = csv.writer(f)
         w.writerow(["atleta", "competicao", "minutos", "grupo", "stat", "valor", "percentil"])
         for s in dados["stats"]:
-            w.writerow([dados["nome"], COMPETICAO, minutos,
-                        s["grupo"], s["stat"], s["valor"], s["percentil"]])
+            w.writerow([dados.get("nome") or NOME_JOGADOR, COMPETICAO, minutos,
+            s["grupo"], s["stat"], s["valor"], s["percentil"]])
 
 if __name__ == "__main__":
     dados = scrape(URL)

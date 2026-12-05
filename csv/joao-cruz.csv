@@ -1,0 +1,43 @@
+atleta,competicao,minutos,grupo,stat,valor,percentil
+João Cruz,Brasileirão Série A,1420,"Shooting Rank",Goals,0.13,42.2
+João Cruz,Brasileirão Série A,1420,"Shooting Rank",Expected goals (xG),0.22,62.3
+João Cruz,Brasileirão Série A,1420,"Shooting Rank",xG on target (xGOT),0.25,65.6
+João Cruz,Brasileirão Série A,1420,"Shooting Rank",Non-penalty xG,0.22,65.6
+João Cruz,Brasileirão Série A,1420,"Shooting Rank",Shots,2.66,68.8
+João Cruz,Brasileirão Série A,1420,"Shooting Rank",Shots on target,0.89,63.0
+João Cruz,Brasileirão Série A,1420,"Shooting Rank",Headed shots,0.19,63.0
+João Cruz,Brasileirão Série A,1420,Passing,Assists,0.44,95.5
+João Cruz,Brasileirão Série A,1420,Passing,Expected assists (xA),0.16,59.7
+João Cruz,Brasileirão Série A,1420,Passing,Successful passes,30.36,59.7
+João Cruz,Brasileirão Série A,1420,Passing,Successful passes %,82.2%,39.6
+João Cruz,Brasileirão Série A,1420,Passing,Accurate long balls,1.96,80.5
+João Cruz,Brasileirão Série A,1420,Passing,Accurate long balls %,56.4%,47.4
+João Cruz,Brasileirão Série A,1420,Passing,Line-breaking passes,3.49,30.5
+João Cruz,Brasileirão Série A,1420,Passing,Chances created,2.28,81.8
+João Cruz,Brasileirão Série A,1420,Passing,Big chances created,0.51,87.0
+João Cruz,Brasileirão Série A,1420,Passing,Successful crosses,1.52,85.1
+João Cruz,Brasileirão Série A,1420,Passing,Successful crosses %,23.5%,54.5
+João Cruz,Brasileirão Série A,1420,Possession,Successful dribbles,1.08,46.8
+João Cruz,Brasileirão Série A,1420,Possession,Successful dribbles %,53.1%,70.8
+João Cruz,Brasileirão Série A,1420,Possession,Duels won,3.80,20.1
+João Cruz,Brasileirão Série A,1420,Possession,Duels won %,40.0%,22.7
+João Cruz,Brasileirão Série A,1420,Possession,Aerial duels won,0.13,11.0
+João Cruz,Brasileirão Série A,1420,Possession,Aerial duels won %,9.5%,8.4
+João Cruz,Brasileirão Série A,1420,Possession,Touches,58.18,64.3
+João Cruz,Brasileirão Série A,1420,Possession,Touches in opposition box,2.15,27.3
+João Cruz,Brasileirão Série A,1420,Possession,Dispossessed,0.89,77.3
+João Cruz,Brasileirão Série A,1420,Possession,Fouls won,1.20,27.9
+João Cruz,Brasileirão Série A,1420,Defending,Defensive contributions,3.42,76.0
+João Cruz,Brasileirão Série A,1420,Defending,Tackles,1.39,54.5
+João Cruz,Brasileirão Série A,1420,Defending,Interceptions,1.14,91.6
+João Cruz,Brasileirão Série A,1420,Defending,Blocked shots,0.13,68.8
+João Cruz,Brasileirão Série A,1420,Defending,Fouls committed,1.77,24.0
+João Cruz,Brasileirão Série A,1420,Defending,Recoveries,3.80,43.5
+João Cruz,Brasileirão Série A,1420,Defending,Possession won final 3rd,0.70,69.5
+João Cruz,Brasileirão Série A,1420,Defending,Dribbled past,1.08,31.8
+João Cruz,Brasileirão Série A,1420,Defending,Clearances,0.76,60.4
+João Cruz,Brasileirão Série A,1420,Defending,Clean sheets,0.00,0.0
+João Cruz,Brasileirão Série A,1420,Defending,Goals conceded while on pitch,1.58,27.9
+João Cruz,Brasileirão Série A,1420,Defending,xG against while on pitch,1.50,39.0
+João Cruz,Brasileirão Série A,1420,Discipline,Yellow cards,0.19,46.8
+João Cruz,Brasileirão Série A,1420,Discipline,Red cards,0.00,100.0

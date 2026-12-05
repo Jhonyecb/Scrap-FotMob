@@ -4,19 +4,19 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
-JOGADOR1 = {"arquivo": "csv/everton-ribeiro25.csv"}
-JOGADOR2 = {"arquivo": "csv/everton-ribeiro26.csv"}
-PNG = "png/Everton26xEverton25.png"
+JOGADOR1 = {"arquivo": "csv/rodrigo-nestor.csv"}
+JOGADOR2 = {"arquivo": "csv/joao-cruz.csv"}
+PNG = "png/NestorxJoaoCruz.png"
 
 METRICAS = [
-    #"Goals",
+    "Goals",
     #"Expected goals (xG)",
     "xG on target (xGOT)",
     #"Penalty goals",
     "Non-penalty xG",
     "Shots",
     "Shots on target",
-    #"Headed shots",
+    "Headed shots",
     "Assists",
     "Expected assists (xA)",
     "Successful passes",
@@ -32,21 +32,21 @@ METRICAS = [
     "Successful dribbles %",
     "Duels won",
     "Duels won %",
-    #"Aerial duels won",
-    #"Aerial duels won %",
+    "Aerial duels won",
+    "Aerial duels won %",
     "Touches",
     "Touches in opposition box",
-    #"Dispossessed",
+    "Dispossessed",
     "Fouls won",
-    #"Defensive contributions",
+    "Defensive contributions",
     "Tackles",
-    #"Interceptions",
-    #"Blocked shots",
-    #"Fouls committed",
+    "Interceptions",
+    "Blocked shots",
+    "Fouls committed",
     "Recoveries",
     "Possession won final 3rd",
-    #"Dribbled past",
-    #"Clearances",
+    "Dribbled past",
+    "Clearances",
     #"Clean sheets",
     #"Goals conceded while on pitch",
     #"xG against while on pitch",
