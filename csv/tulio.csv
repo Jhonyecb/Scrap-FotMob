@@ -1,0 +1,43 @@
+atleta,competicao,minutos,grupo,stat,valor,percentil
+Túlio,Brasileirão Série A,1292,"Shooting Rank",Goals,0.21,38.7
+Túlio,Brasileirão Série A,1292,"Shooting Rank",Expected goals (xG),0.27,36.0
+Túlio,Brasileirão Série A,1292,"Shooting Rank",xG on target (xGOT),0.33,56.0
+Túlio,Brasileirão Série A,1292,"Shooting Rank",Non-penalty xG,0.27,38.7
+Túlio,Brasileirão Série A,1292,"Shooting Rank",Shots,2.72,56.0
+Túlio,Brasileirão Série A,1292,"Shooting Rank",Shots on target,0.77,34.7
+Túlio,Brasileirão Série A,1292,"Shooting Rank",Headed shots,0.77,53.3
+Túlio,Brasileirão Série A,1292,Passing,Assists,0.07,46.7
+Túlio,Brasileirão Série A,1292,Passing,Expected assists (xA),0.03,16.0
+Túlio,Brasileirão Série A,1292,Passing,Successful passes,10.17,22.7
+Túlio,Brasileirão Série A,1292,Passing,Successful passes %,73.0%,40.0
+Túlio,Brasileirão Série A,1292,Passing,Accurate long balls,0.63,74.7
+Túlio,Brasileirão Série A,1292,Passing,Accurate long balls %,75.0%,77.3
+Túlio,Brasileirão Série A,1292,Passing,Line-breaking passes,0.84,8.0
+Túlio,Brasileirão Série A,1292,Passing,Chances created,0.56,13.3
+Túlio,Brasileirão Série A,1292,Passing,Successful crosses,0.07,52.0
+Túlio,Brasileirão Série A,1292,Passing,Successful crosses %,14.3%,53.3
+Túlio,Brasileirão Série A,1292,Possession,Successful dribbles,1.39,86.7
+Túlio,Brasileirão Série A,1292,Possession,Successful dribbles %,62.5%,92.0
+Túlio,Brasileirão Série A,1292,Possession,Duels won,6.06,73.3
+Túlio,Brasileirão Série A,1292,Possession,Duels won %,41.2%,44.0
+Túlio,Brasileirão Série A,1292,Possession,Aerial duels won,2.93,73.3
+Túlio,Brasileirão Série A,1292,Possession,Aerial duels won %,38.5%,53.3
+Túlio,Brasileirão Série A,1292,Possession,Touches,30.23,33.3
+Túlio,Brasileirão Série A,1292,Possession,Touches in opposition box,3.97,33.3
+Túlio,Brasileirão Série A,1292,Possession,Dispossessed,1.74,13.3
+Túlio,Brasileirão Série A,1292,Possession,Fouls won,1.46,46.7
+Túlio,Brasileirão Série A,1292,Defending,Defensive contributions,1.60,42.7
+Túlio,Brasileirão Série A,1292,Defending,Tackles,0.28,20.0
+Túlio,Brasileirão Série A,1292,Defending,Interceptions,0.28,68.0
+Túlio,Brasileirão Série A,1292,Defending,Blocked shots,0.14,72.0
+Túlio,Brasileirão Série A,1292,Defending,Fouls committed,1.67,52.0
+Túlio,Brasileirão Série A,1292,Defending,Penalties conceded,0.07,0.0
+Túlio,Brasileirão Série A,1292,Defending,Recoveries,2.44,60.0
+Túlio,Brasileirão Série A,1292,Defending,Possession won final 3rd,0.42,41.3
+Túlio,Brasileirão Série A,1292,Defending,Dribbled past,0.14,80.0
+Túlio,Brasileirão Série A,1292,Defending,Clearances,0.91,58.7
+Túlio,Brasileirão Série A,1292,Defending,Clean sheets,0.00,0.0
+Túlio,Brasileirão Série A,1292,Defending,Goals conceded while on pitch,1.88,22.7
+Túlio,Brasileirão Série A,1292,Defending,xG against while on pitch,1.83,13.3
+Túlio,Brasileirão Série A,1292,Discipline,Yellow cards,0.07,61.3
+Túlio,Brasileirão Série A,1292,Discipline,Red cards,0.00,100.0
