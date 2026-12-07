@@ -4,9 +4,9 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
-JOGADOR1 = {"arquivo": "csv/rodrigo-nestor.csv"}
-JOGADOR2 = {"arquivo": "csv/joao-cruz.csv"}
-PNG = "png/NestorxJoaoCruz.png"
+JOGADOR1 = {"arquivo": "csv/alvaro-montoro.csv"}
+JOGADOR2 = {"arquivo": "csv/benjamin-rollheiser.csv"}
+PNG = "png/MontoroxRollheiser.png"
 
 METRICAS = [
     "Goals",
@@ -16,37 +16,37 @@ METRICAS = [
     "Non-penalty xG",
     "Shots",
     "Shots on target",
-    "Headed shots",
+    #"Headed shots",
     "Assists",
     "Expected assists (xA)",
     "Successful passes",
-    "Successful passes %",
+    #"Successful passes %",
     "Accurate long balls",
-    "Accurate long balls %",
+    #"Accurate long balls %",
     "Line-breaking passes",
-    "Chances created",
+    #"Chances created",
     "Big chances created",
     "Successful crosses",
-    "Successful crosses %",
+    #"Successful crosses %",
     "Successful dribbles",
-    "Successful dribbles %",
+    #"Successful dribbles %",
     "Duels won",
-    "Duels won %",
+    #"Duels won %",
     "Aerial duels won",
-    "Aerial duels won %",
+    #"Aerial duels won %",
     "Touches",
     "Touches in opposition box",
     "Dispossessed",
     "Fouls won",
     "Defensive contributions",
-    "Tackles",
-    "Interceptions",
-    "Blocked shots",
-    "Fouls committed",
+    #"Tackles",
+    #"Interceptions",
+    #"Blocked shots",
+    #"Fouls committed",
     "Recoveries",
     "Possession won final 3rd",
     "Dribbled past",
-    "Clearances",
+    #"Clearances",
     #"Clean sheets",
     #"Goals conceded while on pitch",
     #"xG against while on pitch",
@@ -91,7 +91,7 @@ TRADUCAO = {
     "Fouls committed": "Faltas cometidas",
     "Recoveries": "Recuperações",
     "Possession won final 3rd": "Recuperações no terço final",
-    "Dribbled past": "Driblado por adversários",
+    "Dribbled past": "Dribles sofridos",
     "Clearances": "Cortes",
     "Clean sheets": "Jogos sem sofrer gols",
     "Goals conceded while on pitch": "Gols sofridos em campo",
@@ -141,7 +141,7 @@ y = np.arange(len(df))[::-1]
 for yi, (_, row) in zip(y, df.iterrows()):
     ax.plot([row["player2"], row["player1"]], [yi, yi], color=CINZA_LINHA, lw=2, zorder=1)
 
-TAM_BOLA = 500
+TAM_BOLA = 600
 ax.scatter(df["player2"], y, color=PRETO, s=TAM_BOLA, zorder=2)
 ax.scatter(df["player1"], y, color=DOURADO, s=TAM_BOLA, zorder=3)
 
@@ -155,7 +155,8 @@ ax.set_yticks(y)
 ax.set_yticklabels(df.index, color=PRETO, fontsize=12, fontweight="bold")
 ax.tick_params(axis="y", length=0, pad=8)
 
-ax.set_xlim(0, 100)
+ax.set_xlim(-4, 104)
+ax.set_xticks(range(0, 101, 20))
 ax.set_xlabel("Percentil", color=PRETO, fontsize=11, fontweight="bold")
 ax.tick_params(axis="x", colors=PRETO, labelsize=10)
 ax.grid(axis="x", color=CINZA_GRADE)

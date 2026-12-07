@@ -14,9 +14,9 @@ from selenium.common.exceptions import TimeoutException
 import unicodedata
 
 # ==================== CONFIGURAÇÃO ====================
-ID_JOGADOR = 1118194
-NOME_JOGADOR = "rodrigo-nestor"
-NOME_ARQUIVO = "csv/rodrigo-nestor.csv"
+ID_JOGADOR = 1946070
+NOME_JOGADOR = "tulio"
+NOME_ARQUIVO = "csv/tulio.csv"
 COMPETICAO = "Brasileirão Série A"
 COMPETICAO_SITE = "Série A"
 TEMPORADA = "2026"
@@ -35,9 +35,10 @@ return { nome, minutos };
 """
 
 EXTRAIR_NOME_JS = """
-return document.querySelector('h1')?.innerText?.trim()
-    || document.querySelector("meta[property='og:title']")?.content?.split('|')[0]?.trim()
-    || document.title.split('|')[0].trim();
+const h1 = document.querySelector('h1')?.innerText?.trim();
+if (h1) return h1;
+const titulo = (document.title || '').split(' - ')[0].split('|')[0].trim();
+return titulo || null;
 """
 
 def criar_driver():
@@ -105,21 +106,53 @@ def ativar_per_90(driver):
     time.sleep(1.5)
 
 def ler_percentil(driver, wrapper):
-    # Move o mouse para fora e depois para a barra, para evitar ler um tooltip antigo
+    """Abre o tooltip desta barra via eventos JS e lê o valor pelo aria-describedby."""
     driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", wrapper)
-    ActionChains(driver).move_to_element(driver.find_element(By.TAG_NAME, "body")).perform()
-    time.sleep(0.2)
-    ActionChains(driver).move_to_element(wrapper).perform()
-    try:
-        tip = WebDriverWait(driver, 3).until(
-            EC.visibility_of_element_located((By.CSS_SELECTOR, "[role='tooltip']"))
+    time.sleep(0.3)
+
+    # Garante que o tooltip anterior fechou antes de abrir o desta barra
+    driver.execute_script("""
+        const el = arguments[0];
+        el.dispatchEvent(new PointerEvent('pointerleave', {bubbles: true, pointerType: 'mouse'}));
+        el.dispatchEvent(new MouseEvent('mouseleave', {bubbles: true}));
+    """, wrapper)
+    time.sleep(0.3)
+
+    for _ in range(3):
+        driver.execute_script("""
+            const el = arguments[0];
+            el.dispatchEvent(new PointerEvent('pointerover', {bubbles: true, pointerType: 'mouse'}));
+            el.dispatchEvent(new PointerEvent('pointerenter', {bubbles: false, pointerType: 'mouse'}));
+            el.dispatchEvent(new PointerEvent('pointermove', {bubbles: true, pointerType: 'mouse'}));
+            el.dispatchEvent(new MouseEvent('mouseover', {bubbles: true}));
+            el.dispatchEvent(new MouseEvent('mousemove', {bubbles: true}));
+        """, wrapper)
+
+        try:
+            WebDriverWait(driver, 2).until(lambda d: wrapper.get_attribute("aria-describedby"))
+        except TimeoutException:
+            # Reenvia o movimento, que o Radix às vezes ignora na primeira vez
+            time.sleep(0.2)
+            continue
+
+        tip_id = wrapper.get_attribute("aria-describedby")
+        texto = driver.execute_script(
+            "const e = document.getElementById(arguments[0]); return e ? e.innerText.trim() : null;",
+            tip_id,
         )
-        texto = tip.text
-    except TimeoutException:
-        return None, ""
-    m = re.search(r"\d+(?:[.,]\d+)?", texto)
-    valor = float(m.group(0).replace(",", ".")) if m else None
-    return valor, texto
+        m = re.search(r"\d+(?:[.,]\d+)?", texto or "")
+        resultado = (float(m.group(0).replace(",", ".")), texto) if m else (None, texto)
+
+        # Fecha o tooltip antes da próxima stat
+        driver.execute_script("""
+            const el = arguments[0];
+            el.dispatchEvent(new PointerEvent('pointerleave', {bubbles: true, pointerType: 'mouse'}));
+            el.dispatchEvent(new MouseEvent('mouseleave', {bubbles: true}));
+        """, wrapper)
+        time.sleep(0.3)
+        return resultado
+
+    return None, "tooltip não abriu após 3 tentativas"
 
 def extrair_stats(driver):
     stats = []

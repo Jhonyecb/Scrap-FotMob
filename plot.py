@@ -6,10 +6,10 @@ from matplotlib.patches import Patch
 import textwrap
 
 # ---------- Configuração ----------
-ATLETA_POSICAO = "Meio-campista"
-ATLETA_TIME = "Athletico Paranaense"
-NOME_ARQUIVO = "csv/joao-cruz.csv"
-PNG = "png/João-Cruz.png"
+ATLETA_POSICAO = "Atacante"
+ATLETA_TIME = "Chapecoense"
+NOME_ARQUIVO = "csv/tulio.csv"
+PNG = "png/tulio.png"
 
 METRICAS = [
     "Goals",
@@ -19,36 +19,36 @@ METRICAS = [
     "Non-penalty xG",
     "Shots",
     "Shots on target",
-    #"Headed shots",
+    "Headed shots",
     "Assists",
     "Expected assists (xA)",
     "Successful passes",
-    "Successful passes %",
-    #"Accurate long balls",
+    #"Successful passes %",
+    "Accurate long balls",
     #"Accurate long balls %",
     "Line-breaking passes",
-    "Chances created",
+    #"Chances created",
     "Big chances created",
     "Successful crosses",
-    "Successful crosses %",
+    #"Successful crosses %",
     "Successful dribbles",
-    "Successful dribbles %",
+    #"Successful dribbles %",
     "Duels won",
-    "Duels won %",
-    #"Aerial duels won",
+    #"Duels won %",
+    "Aerial duels won",
     #"Aerial duels won %",
     "Touches",
     "Touches in opposition box",
-    #"Dispossessed",
-    #"Fouls won",
-    #"Defensive contributions",
-    "Tackles",
-    "Interceptions",
+    "Dispossessed",
+    "Fouls won",
+    "Defensive contributions",
+    #"Tackles",
+    #"Interceptions",
     #"Blocked shots",
     #"Fouls committed",
     "Recoveries",
     "Possession won final 3rd",
-    #"Dribbled past",
+    "Dribbled past",
     #"Clearances",
     #"Clean sheets",
     #"Goals conceded while on pitch",
@@ -94,7 +94,7 @@ TRADUCAO = {
     "Fouls committed": "Faltas cometidas",
     "Recoveries": "Recuperações",
     "Possession won final 3rd": "Recuperações no terço final",
-    "Dribbled past": "Driblado por adversários",
+    "Dribbled past": "Dribles sofridos",
     "Clearances": "Cortes",
     "Clean sheets": "Jogos sem sofrer gols",
     "Goals conceded while on pitch": "Gols sofridos em campo",
