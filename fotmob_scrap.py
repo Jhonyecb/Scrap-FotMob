@@ -14,9 +14,9 @@ from selenium.common.exceptions import TimeoutException
 import unicodedata
 
 # ==================== CONFIGURAÇÃO ====================
-ID_JOGADOR = 1946070
-NOME_JOGADOR = "tulio"
-NOME_ARQUIVO = "csv/tulio.csv"
+ID_JOGADOR = 360559
+NOME_JOGADOR = "hakim-ziyech"
+NOME_ARQUIVO = "csv/hakim-ziyech.csv"
 COMPETICAO = "Brasileirão Série A"
 COMPETICAO_SITE = "Série A"
 TEMPORADA = "2026"

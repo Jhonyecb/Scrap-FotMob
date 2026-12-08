@@ -4,12 +4,12 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
-JOGADOR1 = {"arquivo": "csv/alvaro-montoro.csv"}
+JOGADOR1 = {"arquivo": "csv/hakim-ziyech.csv"}
 JOGADOR2 = {"arquivo": "csv/benjamin-rollheiser.csv"}
-PNG = "png/MontoroxRollheiser.png"
+PNG = "png/benjamin-rollheiser.png"
 
 METRICAS = [
-    "Goals",
+    #"Goals",
     #"Expected goals (xG)",
     "xG on target (xGOT)",
     #"Penalty goals",
@@ -17,14 +17,14 @@ METRICAS = [
     "Shots",
     "Shots on target",
     #"Headed shots",
-    "Assists",
+    #"Assists",
     "Expected assists (xA)",
     "Successful passes",
     #"Successful passes %",
     "Accurate long balls",
     #"Accurate long balls %",
     "Line-breaking passes",
-    #"Chances created",
+    "Chances created",
     "Big chances created",
     "Successful crosses",
     #"Successful crosses %",

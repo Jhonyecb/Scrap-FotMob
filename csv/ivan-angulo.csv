@@ -1,0 +1,44 @@
+atleta,competicao,minutos,grupo,stat,valor,percentil
+Iván Angulo,MLS,3078,"Shooting Rank",Goals,0.20,86.2
+Iván Angulo,MLS,3078,"Shooting Rank",Expected goals (xG),0.18,81.9
+Iván Angulo,MLS,3078,"Shooting Rank",xG on target (xGOT),0.16,77.1
+Iván Angulo,MLS,3078,"Shooting Rank",Non-penalty xG,0.18,82.9
+Iván Angulo,MLS,3078,"Shooting Rank",Shots,0.88,41.0
+Iván Angulo,MLS,3078,"Shooting Rank",Shots on target,0.53,72.9
+Iván Angulo,MLS,3078,"Shooting Rank",Headed shots,0.03,51.9
+Iván Angulo,MLS,3078,Passing,Assists,0.18,75.2
+Iván Angulo,MLS,3078,Passing,Expected assists (xA),0.15,74.3
+Iván Angulo,MLS,3078,Passing,Successful passes,36.26,41.0
+Iván Angulo,MLS,3078,Passing,Successful passes %,86.4%,51.4
+Iván Angulo,MLS,3078,Passing,Accurate long balls,0.82,18.6
+Iván Angulo,MLS,3078,Passing,Accurate long balls %,51.9%,34.8
+Iván Angulo,MLS,3078,Passing,Line-breaking passes,8.16,49.5
+Iván Angulo,MLS,3078,Passing,Chances created,1.37,71.9
+Iván Angulo,MLS,3078,Passing,Big chances created,0.35,85.2
+Iván Angulo,MLS,3078,Passing,Successful crosses,0.35,65.7
+Iván Angulo,MLS,3078,Passing,Successful crosses %,32.4%,77.1
+Iván Angulo,MLS,3078,Possession,Successful dribbles,1.58,93.8
+Iván Angulo,MLS,3078,Possession,Successful dribbles %,44.3%,37.6
+Iván Angulo,MLS,3078,Possession,Duels won,5.29,74.8
+Iván Angulo,MLS,3078,Possession,Duels won %,51.1%,62.9
+Iván Angulo,MLS,3078,Possession,Aerial duels won,0.20,12.9
+Iván Angulo,MLS,3078,Possession,Aerial duels won %,31.8%,19.5
+Iván Angulo,MLS,3078,Possession,Touches,60.41,43.8
+Iván Angulo,MLS,3078,Possession,Touches in opposition box,2.72,72.9
+Iván Angulo,MLS,3078,Possession,Dispossessed,0.79,48.6
+Iván Angulo,MLS,3078,Possession,Fouls won,1.11,49.5
+Iván Angulo,MLS,3078,Defending,Defensive contributions,3.80,34.8
+Iván Angulo,MLS,3078,Defending,Tackles,2.40,76.7
+Iván Angulo,MLS,3078,Defending,Interceptions,0.79,35.7
+Iván Angulo,MLS,3078,Defending,Blocked shots,0.12,34.3
+Iván Angulo,MLS,3078,Defending,Fouls committed,0.96,75.7
+Iván Angulo,MLS,3078,Defending,Penalties conceded,0.03,16.7
+Iván Angulo,MLS,3078,Defending,Recoveries,5.47,74.3
+Iván Angulo,MLS,3078,Defending,Possession won final 3rd,0.53,54.8
+Iván Angulo,MLS,3078,Defending,Dribbled past,0.88,39.5
+Iván Angulo,MLS,3078,Defending,Clearances,0.50,12.4
+Iván Angulo,MLS,3078,Defending,Clean sheets,0.12,73.8
+Iván Angulo,MLS,3078,Defending,Goals conceded while on pitch,2.25,15.2
+Iván Angulo,MLS,3078,Defending,xG against while on pitch,2.15,12.9
+Iván Angulo,MLS,3078,Discipline,Yellow cards,0.20,58.1
+Iván Angulo,MLS,3078,Discipline,Red cards,0.00,100.0

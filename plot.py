@@ -6,28 +6,28 @@ from matplotlib.patches import Patch
 import textwrap
 
 # ---------- Configuração ----------
-ATLETA_POSICAO = "Atacante"
-ATLETA_TIME = "Chapecoense"
-NOME_ARQUIVO = "csv/tulio.csv"
-PNG = "png/tulio.png"
+ATLETA_POSICAO = "Meia-atacante"
+ATLETA_TIME = "Botafogo"
+NOME_ARQUIVO = "csv/hakim-ziyech.csv"
+PNG = "png/Hakim-Ziyech.png"
 
 METRICAS = [
-    "Goals",
+    #"Goals",
     #"Expected goals (xG)",
     "xG on target (xGOT)",
     #"Penalty goals",
     "Non-penalty xG",
     "Shots",
     "Shots on target",
-    "Headed shots",
-    "Assists",
+    #"Headed shots",
+    #"Assists",
     "Expected assists (xA)",
     "Successful passes",
     #"Successful passes %",
     "Accurate long balls",
     #"Accurate long balls %",
     "Line-breaking passes",
-    #"Chances created",
+    "Chances created",
     "Big chances created",
     "Successful crosses",
     #"Successful crosses %",
@@ -35,7 +35,7 @@ METRICAS = [
     #"Successful dribbles %",
     "Duels won",
     #"Duels won %",
-    "Aerial duels won",
+    #"Aerial duels won",
     #"Aerial duels won %",
     "Touches",
     "Touches in opposition box",

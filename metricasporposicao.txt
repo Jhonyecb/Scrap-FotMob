@@ -3,7 +3,7 @@ Atacantes
 
 Meia-atacantes/Pontas
 METRICAS = [
-    "Goals",
+    #"Goals",
     #"Expected goals (xG)",
     "xG on target (xGOT)",
     #"Penalty goals",
@@ -11,14 +11,14 @@ METRICAS = [
     "Shots",
     "Shots on target",
     #"Headed shots",
-    "Assists",
+    #"Assists",
     "Expected assists (xA)",
     "Successful passes",
     #"Successful passes %",
     "Accurate long balls",
     #"Accurate long balls %",
     "Line-breaking passes",
-    #"Chances created",
+    "Chances created",
     "Big chances created",
     "Successful crosses",
     #"Successful crosses %",
